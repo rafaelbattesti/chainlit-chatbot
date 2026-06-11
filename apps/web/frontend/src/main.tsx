@@ -6,7 +6,7 @@ import "./index.css";
 import { ChainlitAPI, ChainlitContext } from "@chainlit/react-client";
 
 const CHAINLIT_SERVER =
-  import.meta.env.VITE_CHAINLIT_SERVER_URL ?? "http://localhost:8000/chainlit";
+  import.meta.env.VITE_CHAINLIT_SERVER_URL ?? "http://localhost:8000";
 
 const apiClient = new ChainlitAPI(CHAINLIT_SERVER, "webapp");
 

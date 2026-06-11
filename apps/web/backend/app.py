@@ -28,4 +28,4 @@ async def healthz():
     return {"status": "ok"}
 
 
-mount_chainlit(app=app, target="cl_app.py", path="/chat")
+mount_chainlit(app=app, target="cl_app.py", path="/")

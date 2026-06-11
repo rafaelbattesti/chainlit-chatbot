@@ -8,4 +8,4 @@ async def on_chat_start():
 
 @cl.on_message
 async def on_message(message: cl.Message):
-    await msg.send()
+    await message.send()
