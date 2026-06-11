@@ -11,3 +11,4 @@ venv/
 .env.local
 payloads/
 .DS_Store
+.agents/
